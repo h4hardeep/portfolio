@@ -1,0 +1,6 @@
+- [x] Review the existing Motion Website link and the portfolio’s sample-page navigation pattern.
+- [x] Replace the external new-tab link with a same-tab portfolio route for the Motion Website sample.
+- [x] Change the Motion Website link to open the supplied live website in the same browser tab.
+- [ ] Add a native Back to Portfolio button inside the separately hosted Aurelia sample after its project is attached for editing.
+- [x] Validate the same-tab link with a production build and a rendered portfolio review.
+- [ ] Save the published checkpoint.

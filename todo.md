@@ -1,0 +1,71 @@
+- [x] Verify the updated phone number, email address, Instagram URL, LinkedIn URL, and name treatment.
+- [x] Replace the malformed inline wordmark styling with a coherent Editorial Orbit treatment.
+- [x] Run validation and confirm the updated portfolio renders cleanly.
+- [x] Prepare the verified project state for checkpointing.
+- [ ] Confirm that the supplied public OneDrive URL renders the selected logo asset.
+- [x] Replace the unusable OneDrive viewer reference with the user’s uploaded portrait asset.
+- [x] Store the portrait as a persistent web asset and integrate it into the hero design.
+- [x] Validate the refreshed portfolio across desktop, mobile, and production build checks.
+- [x] Confirm the updated orange wordmark and the current hero portrait render together as intended.
+- [x] Restore the prior abstract hero artwork and position the portrait at the portfolio’s top-left.
+- [x] Validate the revised composition across desktop, mobile, and production build checks.
+- [x] Remove the footer logo/name and center the Designed by Hardeep Singh credit.
+- [x] Validate the centered footer credit and production build.
+- [x] Remove the header logo beside Hardeep Singh’s name and verify the adjusted header layout.
+- [x] Validate the updated header layout and production build.
+- [x] Replace the unsupported wordmark font declaration with a valid display style and add left spacing before the name.
+- [x] Validate the refined wordmark spacing and production build.
+- [ ] Save the refined wordmark checkpoint.
+- [x] Inspect the mobile header and hero overflow at a phone viewport.
+- [x] Correct responsive wordmark, hero type, and floating-note behavior for phone screens.
+- [x] Validate the mobile layout at a 320px viewport and confirm the production build.
+- [ ] Save the mobile overflow fix checkpoint.
+- [x] Inspect overflow in the selected-work cards at a mobile viewport.
+- [x] Correct all three project-card labels, prompts, and descriptions for mobile width.
+- [x] Validate all three project cards at a 320px viewport and confirm the production build.
+- [ ] Save the project-card mobile fix checkpoint.
+- [x] Remove the bottom floating availability note.
+- [x] Validate the note removal and production build.
+- [x] Add an animated React technology badge to the opening hero section.
+- [x] Validate the badge at desktop and mobile sizes and confirm the production build.
+- [ ] Save the opening technology badge checkpoint.
+- [x] Add a personal introduction section with Hardeep Singh’s birthplace, residence, exam achievement, and NIT Jalandhar education.
+- [x] Confirm the introduction section and fact cards are legible and contained on desktop and mobile.
+- [x] Confirm the introduction section passes type and production-build validation.
+- [ ] Save the introduction update checkpoint.
+- [x] Inspect current text and vertical-line clearance on desktop and mobile.
+- [x] Increase spacing so text does not visually strike the editorial line across the hero and major sections.
+- [x] Confirm the refined editorial-line clearance is preserved on desktop and mobile.
+- [x] Confirm the spacing refinement passes type and production-build validation.
+- [ ] Save the spacing refinement checkpoint.
+- [x] Crop Hardeep Singh’s portrait to an upper-body composition with no visible legs.
+- [x] Apply the cropped portrait and confirm the profile note is clear on desktop and mobile.
+- [x] Confirm the cropped portrait passes type and production-build validation.
+- [ ] Save the cropped portrait checkpoint.
+- [x] Create a wider upper-body portrait crop that retains Hardeep Singh’s hands.
+- [x] Apply the revised crop and confirm the profile note includes Hardeep Singh’s hands on desktop and mobile.
+- [x] Confirm the revised portrait crop passes type and production-build validation.
+- [ ] Save the revised portrait checkpoint.
+- [x] Review the shared coffee sample link and include it as the source link for the project sample.
+- [x] Add a Project Sample section for the basic coffee website, including the ₹1,500–₹4,000 price range.
+- [x] Confirm the coffee Project Sample section is readable and contained on desktop and mobile.
+- [x] Confirm the coffee Project Sample section passes type and production-build validation.
+- [ ] Save the coffee sample checkpoint.
+- [x] Move the coffee Project Sample section to immediately before the contact section.
+- [x] Confirm the coffee Project Sample sits immediately before the contact section and passes the production build.
+- [ ] Save the reordered portfolio checkpoint.
+- [x] Build a dedicated live coffee sample page within the portfolio.
+- [x] Link the Project Sample card to the new coffee sample page rather than the chat replay.
+- [x] Confirm the portfolio entry point and live coffee sample page are clear and contained on desktop and mobile.
+- [x] Confirm the live coffee sample route and portfolio link pass type and production-build validation.
+- [ ] Save the live coffee sample checkpoint.
+- [x] Add search-indexing metadata and sitemap support for the portfolio.
+- [ ] Check Google Search Console access and request indexing if ownership can be verified.
+- [ ] Report indexing readiness and any remaining user actions.
+- [ ] Restrict browser activity to Google Search Console and the portfolio indexing workflow only.
+- [x] Replace the portfolio contact email with webcreator1313@gmail.com.
+- [x] Validate the new contact email and production build.
+- [ ] Save the updated contact-email checkpoint.
+- [ ] Confirm the Google Search Console verification filename and required HTML content.
+- [ ] Add the Google verification HTML file and validate it at the public site URL.
+- [ ] Save the verified portfolio checkpoint and share the verification URL.

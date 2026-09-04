@@ -1,0 +1,5 @@
+- [ ] Inspect the final Motion Website sample references in the portfolio.
+- [ ] Remove the final Motion Website sample card and its public route.
+- [ ] Validate the remaining portfolio samples and publish the removal.
+- [ ] Reinforce the Hardeep Singh portfolio frame and designer annotation on the coffee, standard, and premium sample routes.
+- [ ] Replace visible placeholder-brand details on the premium sample with intentional sample-only content.

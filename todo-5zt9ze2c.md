@@ -1,0 +1,10 @@
+- [x] Confirm the Google Search Console verification filename and required HTML content.
+- [x] Add the Google verification HTML file and validate it at the public site URL.
+- [x] Save the verified portfolio checkpoint and share the verification URL.
+- [x] Add `google944d08fac0fd5864.html` with the matching verification text.
+- [x] Validate the new verification URL in the portfolio preview.
+- [ ] Confirm the new verification URL after production deployment propagation.
+- [x] Locate every portrait reference used by the portfolio interface.
+- [x] Remove the portrait and rebalance the affected layout.
+- [x] Validate the updated portfolio at desktop and mobile sizes.
+- [ ] Publish the portrait-free portfolio update.

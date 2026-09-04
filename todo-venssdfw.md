@@ -1,0 +1,7 @@
+- [x] Verify the user-updated coffee, standard, and premium website price ranges in source and the rendered portfolio.
+- [x] Run the portfolio type check and confirm all revised price strings are present.
+- [ ] Save the revised service-pricing checkpoint.
+- [x] Replace the external new-tab Aurelia link with an internal same-tab sample route.
+- [x] Add a visible Back to portfolio button to the Aurelia sample route.
+- [x] Validate the motion-sample navigation flow.
+- [ ] Save the motion-sample navigation checkpoint.

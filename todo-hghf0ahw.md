@@ -1,0 +1,35 @@
+- [x] Inspect the Standard Website preview links and the live sample’s routing options.
+- [x] Remove duplicate Standard Website preview clicks and retain a single bottom call-to-action.
+- [x] Make the Standard Website call-to-action open the sample in the same browser tab.
+- [x] Add a visible back-to-portfolio control to the Standard Website sample route.
+- [x] Validate the Standard Website navigation flow and publish the update.
+- [x] Document every supplied ForgeFit sample section and interaction that needs to appear in the portfolio route.
+- [x] Replace the abbreviated ForgeFit case note with the full supplied sample experience.
+- [x] Preserve one clear return-to-portfolio control without hiding the sample content.
+- [x] Validate the recreated sample on desktop and mobile, then publish it.
+- [x] Add a Samples shortcut that moves visitors to the portfolio website examples.
+- [x] Verify the shortcut on desktop and mobile navigation, then publish the update.
+- [x] Review the shortcut navigation’s desktop and mobile visual treatment.
+- [x] Refine the shortcut navigation to a quieter editorial style and verify the result.
+- [x] Reduce the shortcut navigation scale and spacing for a smaller visual footprint.
+- [x] Verify the compact shortcut treatment and publish the update.
+- [x] Inspect the supplied third sample and map its complete content for the portfolio route.
+- [x] Add the Premium Website entry with a Rs. 8500–Rs. 10500 price range and one entry action.
+- [x] Add one return-to-portfolio control on the Premium Website route.
+- [x] Verify the Premium Website sample and publish the update.
+- [x] Inspect the Standard Website sample at a mobile viewport to locate overflowing text.
+- [x] Correct mobile text wrapping and layout constraints in the Standard Website sample.
+- [x] Verify the overflow fix and publish the update.
+- [x] Reproduce all remaining Standard Website mobile overflow and inspect the seven-error popup.
+- [x] Correct every affected mobile layout constraint and remove the popup’s error source.
+- [x] Verify the complete phone view and confirm there are no remaining popup errors.
+- [x] Inspect the first ForgeFit content section at phone width to locate overlapping elements.
+- [x] Correct the mobile section grid, heading scale, and spacing.
+- [x] Verify the first-section layout and publish the update.
+- [x] Confirm the approved SEO scope and factual identity details before making search-visibility changes.
+- [x] Audit and implement the approved metadata, structured-data, and content improvements.
+- [x] Validate the SEO changes and publish the update.
+- [x] Approve Option 2 and confirm the Amritsar and NIT Jalandhar identity statement.
+- [x] Audit the current SEO metadata, structured data, image alternatives, and portfolio copy.
+- [x] Implement the Option 2 metadata, structured-data, identity, and project-copy improvements.
+- [x] Validate the SEO output, site build, and visual presentation before publishing.
